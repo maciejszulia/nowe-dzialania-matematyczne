@@ -51,3 +51,7 @@ The Polish documents follow the rules of Polszczyzna Kontrolowana (controlled Po
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Documentation
+
+[Architecture documentation (arc42)](docs/architecture/README.md)
