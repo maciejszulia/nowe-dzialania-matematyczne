@@ -1,5 +1,7 @@
 # Nowe działania matematyczne
 
+> To repozytorium jest zarchiwizowane. Kod i cała historia są w katalogu [arytmetyki-generowane-funkcyjnie/p-addition](https://github.com/maciejszulia/arytmetyki-generowane-funkcyjnie/tree/main/p-addition).
+
 [English](README.md)
 
 Repozytorium zbiera działania matematyczne, które mają zastosowanie w fizyce i w technice. Każde działanie ma osobny katalog.

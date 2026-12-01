@@ -1,5 +1,7 @@
 # New mathematical operations
 
+> This repository is archived. The code and its full history now live in [arytmetyki-generowane-funkcyjnie/p-addition](https://github.com/maciejszulia/arytmetyki-generowane-funkcyjnie/tree/main/p-addition).
+
 [Polski](README.pl.md)
 
 This repository collects mathematical operations that have applications in physics and engineering. Each operation has its own directory. The detailed documents are written in Polish.
